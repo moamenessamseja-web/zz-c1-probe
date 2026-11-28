@@ -9,8 +9,8 @@ Evidence levels: *read* < *sanity* < *CI* < *artifact inspected* < *owner's devi
 |---|---|---|
 | … | Not started | |
 
+| probe item | Done |
+
 ## Verification log
 | Build | Commit | CI | Device |
 |---|---|---|---|
-
-| probe item | Done |
